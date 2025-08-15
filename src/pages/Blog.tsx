@@ -216,7 +216,7 @@ const Blog: React.FC = () => {
                     placeholder="Search articles..."
                     value={searchTerm}
                     onChange={(e) => setSearchTerm(e.target.value)}
-                    className="pl-10 bg-glass border-white/10 backdrop-blur-xl"
+                    className="pl-10 bg-glass border-white/1 backdrop-blur-xl"
                   />
                 </div>
               </div>
@@ -271,7 +271,7 @@ const Blog: React.FC = () => {
                 >
                   {featuredPosts.map((post) => (
                     <motion.div key={post.id} variants={cardVariants}>
-                      <Card className="h-full bg-glass border-white/10 backdrop-blur-xl hover:border-primary/30 transition-all duration-300 group cursor-pointer">
+                      <Card className="h-full bg-glass border-white/1 backdrop-blur-xl hover:border-primary/30 transition-all duration-300 group cursor-pointer">
                         <CardHeader>
                           <div className="flex items-start justify-between mb-2">
                             <Badge
@@ -359,7 +359,7 @@ const Blog: React.FC = () => {
                   >
                     {regularPosts.map((post) => (
                       <motion.div key={post.id} variants={cardVariants}>
-                        <Card className="h-full bg-glass border-white/10 backdrop-blur-xl hover:border-primary/30 transition-all duration-300 group cursor-pointer">
+                        <Card className="h-full bg-glass border-white/1 backdrop-blur-xl hover:border-primary/30 transition-all duration-300 group cursor-pointer">
                           <CardHeader>
                             <div className="flex items-center justify-between mb-2">
                               <div className="flex items-center gap-1 text-xs text-muted-foreground">
