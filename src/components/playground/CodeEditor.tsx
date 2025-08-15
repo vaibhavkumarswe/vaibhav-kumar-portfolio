@@ -1,7 +1,7 @@
-import React, { useRef, useEffect } from 'react';
-import Editor from '@monaco-editor/react';
-import { useTheme } from '@/store/themeStore';
-import { Card } from '@/components/ui/card';
+import React, { useRef, useEffect } from "react";
+import Editor from "@monaco-editor/react";
+import { useTheme } from "@/store/themeStore";
+import { Card } from "@/components/ui/card";
 
 interface CodeEditorProps {
   value: string;
@@ -14,36 +14,36 @@ interface CodeEditorProps {
 export const CodeEditor: React.FC<CodeEditorProps> = ({
   value,
   onChange,
-  language = 'javascript',
-  height = '400px',
-  readOnly = false
+  language = "javascript",
+  height = "400px",
+  readOnly = false,
 }) => {
   const { theme } = useTheme();
   const editorRef = useRef<any>(null);
 
   const handleEditorDidMount = (editor: any, monaco: any) => {
     editorRef.current = editor;
-    
+
     // Configure editor options
     editor.updateOptions({
       fontSize: 14,
-      fontFamily: 'JetBrains Mono, Monaco, Consolas, monospace',
+      fontFamily: "JetBrains Mono, Monaco, Consolas, monospace",
       lineHeight: 1.5,
       minimap: { enabled: false },
       scrollBeyondLastLine: false,
-      wordWrap: 'on',
+      wordWrap: "on",
       automaticLayout: true,
       tabSize: 2,
       insertSpaces: true,
-      renderLineHighlight: 'line',
+      renderLineHighlight: "line",
       selectOnLineNumbers: true,
       roundedSelection: true,
       readOnly,
-      cursorStyle: 'line',
-      cursorBlinking: 'blink',
+      cursorStyle: "line",
+      cursorBlinking: "blink",
       folding: true,
       foldingHighlight: true,
-      showFoldingControls: 'always',
+      showFoldingControls: "always",
       dragAndDrop: true,
       formatOnPaste: true,
       formatOnType: true,
@@ -52,7 +52,7 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
     // Add custom key bindings
     editor.addCommand(monaco.KeyMod.CtrlCmd | monaco.KeyCode.Enter, () => {
       // Trigger run/test on Ctrl+Enter
-      const event = new CustomEvent('runCode');
+      const event = new CustomEvent("runCode");
       window.dispatchEvent(event);
     });
   };
@@ -64,20 +64,20 @@ export const CodeEditor: React.FC<CodeEditorProps> = ({
   };
 
   return (
-    <Card className="bg-glass border-white/10 backdrop-blur-xl overflow-hidden">
+    <Card className="bg-glass border-white/1 backdrop-blur-xl overflow-hidden">
       <Editor
         height={height}
         language={language}
         value={value}
-        theme={theme === 'dark' ? 'vs-dark' : 'light'}
+        theme={theme === "dark" ? "vs-dark" : "light"}
         onChange={handleEditorChange}
         onMount={handleEditorDidMount}
         options={{
           padding: { top: 16, bottom: 16 },
           glyphMargin: false,
-          lineNumbers: 'on',
+          lineNumbers: "on",
           lineNumbersMinChars: 3,
-          renderWhitespace: 'boundary',
+          renderWhitespace: "boundary",
           smoothScrolling: true,
           contextmenu: true,
           fixedOverflowWidgets: true,

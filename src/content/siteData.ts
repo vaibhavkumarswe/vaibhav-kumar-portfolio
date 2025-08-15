@@ -75,6 +75,12 @@ export const siteData = {
     avatar: "/avatar.jpg",
     tagline: "Building the future, one line of code at a time",
   } as Profile,
+  
+  contact: {
+    email: "hello@vaibhavkumar.dev",
+    phone: "+91 555 123 4567",
+    location: "Hyderabad, India",
+  },
 
   links: {
     github: "https://github.com/vaibhavkumar",

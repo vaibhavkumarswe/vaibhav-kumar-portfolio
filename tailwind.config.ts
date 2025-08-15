@@ -88,6 +88,8 @@ export default {
         slowRotate: "slowRotate 60s linear infinite",
         glowPulse: "glowPulse 6s ease-in-out infinite",
         gradientShift: "gradientShift 12s ease-in-out infinite",
+        floatBlob: "floatBlob 20s ease-in-out infinite",
+        pulseGlow: "pulseGlow 10s ease-in-out infinite",
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -198,6 +200,14 @@ export default {
           "0%": { backgroundPosition: "0% 50%" },
           "50%": { backgroundPosition: "100% 50%" },
           "100%": { backgroundPosition: "0% 50%" },
+        },
+        floatBlob: {
+          "0%, 100%": { transform: "translate(0,0) scale(1)" },
+          "50%": { transform: "translate(20px, -30px) scale(1.05)" },
+        },
+        pulseGlow: {
+          "0%, 100%": { transform: "scale(1)", opacity: "0.25" },
+          "50%": { transform: "scale(1.1)", opacity: "0.35" },
         },
       },
     },

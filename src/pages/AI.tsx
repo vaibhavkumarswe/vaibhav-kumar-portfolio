@@ -191,7 +191,7 @@ const AI: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
             {/* Features Sidebar */}
             <div className="lg:col-span-1">
-              <Card className="bg-glass border-white/10 backdrop-blur-xl sticky top-24">
+              <Card className="bg-glass border-white/1 backdrop-blur-xl sticky top-24">
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
                     <Sparkles className="w-5 h-5 text-primary" />
@@ -220,7 +220,7 @@ const AI: React.FC = () => {
 
             {/* Chat Interface */}
             <div className="lg:col-span-3">
-              <Card className="bg-glass border-white/10 backdrop-blur-xl h-[600px] flex flex-col">
+              <Card className="bg-glass border-white/1 backdrop-blur-xl h-[600px] flex flex-col">
                 {/* Chat Header */}
                 <CardHeader className="flex-shrink-0">
                   <div className="flex items-center justify-between">
